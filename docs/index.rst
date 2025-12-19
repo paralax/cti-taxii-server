@@ -15,6 +15,7 @@ Welcome to medallion's documentation!
    compatibility
    custom_backend
    mongodb_schema
+   postgres_backend
    contributing
 
 
